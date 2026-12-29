@@ -26,14 +26,19 @@
   <a href="https://github.com/Avishi03/AI-Research-Assistant--Hybrid-RAG-System"><img src="./rag.svg" width="49%" alt="Hybrid RAG research assistant"></a>
 </p>
 
-## Toolbox
+## Pac-Man eats my commits
 
-| | |
-|---|---|
-| **Models** | PyTorch · Transformers · Hugging Face · NeMo · LangChain |
-| **Backend** | Python · FastAPI · PostgreSQL · Redis · Kafka |
-| **Infra** | Docker · AWS · Terraform · Kubernetes |
-| **Also speaks** | C/C++ · CUDA · Java · SQL |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avishi03/Avishi03/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avishi03/Avishi03/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man game played on my contribution graph" src="https://raw.githubusercontent.com/Avishi03/Avishi03/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+## 💻 Tech Stack
+
+### Languages and Tools
+
+<img src="./toolbox.svg" width="100%" alt="C, C++, Python, LaTeX, Bash, PowerShell, AWS, Cloudflare, Django, CUDA, Flask, FastAPI, JWT, Nginx, MySQL, MongoDB, Redis, PostgreSQL, Canva, pandas, NumPy, Matplotlib, PyTorch, scikit-learn, SciPy, GitHub, GitHub Actions, Selenium, Docker, Kubernetes, Swagger">
 
 ## Off the keyboard
 

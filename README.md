@@ -1,14 +1,40 @@
-# About Me:
+<img src="./assets/header.svg" width="100%" alt="Avishi Agrawal. I give research a backend, and signals a meaning.">
 
-🎓 B.Tech Data Science & AI @ IIIT Dharwad | CGPA 9.52 | Reliance Scholar 2023<br><br>🔬 Undergraduate Researcher — building a voice OTP authentication pipeline<br>   with speaker verification (ECAPA-TDNN) + Conformer ASR at IIIT Dharwad<br><br>🛠️ I love turning research ideas into real systems —<br>   from scalable backend platforms to multimodel pipelines<br><br>⚡ Tech I work with:<br>   Python · FastAPI · PyTorch · PostgreSQL · Redis · Docker · AWS · Kafka<br><br>🌱 Currently leveling up in:<br>   ML infrastructure · Distributed systems · Backend optimisation<br><br>✍️ Beyond code — dancer 💃 · singer 🎵 · poet 📝 · sketcher 🎨<br>   I write on Women Empowerment (Medium), Blockchain (X),<br>   and run a dance page on Instagram & YouTube<br><br>🤝 Always open to connect on AI, ML & emerging tech!<br>   📬 avishiagrawal0309@gmail.com
+<p align="center">
+  <b>B.Tech Data Science &amp; AI, IIIT Dharwad</b> · CGPA 9.52 · Reliance Scholar 2023<br>
+  <a href="https://www.linkedin.com/in/avishi-agrawal-abb539316/">LinkedIn</a> ·
+  <a href="mailto:avishiagrawal0309@gmail.com">Email</a> ·
+  <a href="https://medium.com/@avishiagrawal2004">Medium</a> ·
+  <a href="https://x.com/Blogblock_chain">X</a> ·
+  <a href="https://www.youtube.com/@beingavishi09">YouTube</a>
+</p>
 
+<img src="./assets/path.svg" width="100%" alt="IIIT Dharwad voice research since Aug 2024, Vocab.ai AI and ML intern from Dec 2025, IIT Madras research intern from May 2026, Cashfree backend intern since Aug 2026">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avishi-agrawal-abb539316/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@avishiagrawal2004) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Blogblock_chain) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@beingavishi09) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:avishiagrawal0309@gmail.com) 
+## Things I've built
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=Avishi03&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Avishi03&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://github.com/Avishi03/Drishti"><img src="./assets/drishti.svg" width="49%" alt="DRISHTI: team multi-agent investment platform, 2nd Runner-Up at ET GenAI Hackathon 2026"></a>
+  <a href="https://www.linkedin.com/in/avishi-agrawal-abb539316/"><img src="./assets/voice.svg" width="49%" alt="Voice OTP research: 94.23% speaker ID accuracy"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Avishi03/glance-fashion-retrieval"><img src="./assets/fashion.svg" width="49%" alt="Fashion retrieval with per-garment matching"></a>
+  <a href="https://github.com/Avishi03/url-shortner-"><img src="./assets/shortener.svg" width="49%" alt="URL shortener with FastAPI, Redis and Kafka"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Avishi03/parametric-curve-fitting"><img src="./assets/curve.svg" width="49%" alt="Parametric curve fitting, RMS residual 3.5e-6"></a>
+  <a href="https://github.com/Avishi03/AI-Research-Assistant--Hybrid-RAG-System"><img src="./assets/rag.svg" width="49%" alt="Hybrid RAG research assistant"></a>
+</p>
 
+## Toolbox
+
+| | |
+|---|---|
+| **Models** | PyTorch · Transformers · Hugging Face · NeMo · LangChain |
+| **Backend** | Python · FastAPI · PostgreSQL · Redis · Kafka |
+| **Infra** | Docker · AWS · Terraform · Kubernetes |
+| **Also speaks** | C/C++ · CUDA · Java · SQL |
+
+## Off the keyboard
+
+Dancer, singer, poet, sketcher. I led a team of 40 at E-Cell, headed the Dance Club and played inter-IIIT basketball and table tennis. I write about women's empowerment and about blockchain.
